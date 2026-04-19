@@ -43,7 +43,7 @@ const App = () => {
     <div className="dashboard-container">
       <div className="main-content">
         <header className="header">
-          <div className="logo">BEAST-SCRAPER // INTELLIGENCE</div>
+          <div className="logo">BEAST-SCRAPER</div>
           <div className="search-bar">
             <input 
               type="text" 

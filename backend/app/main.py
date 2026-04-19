@@ -9,7 +9,7 @@ import logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-app = FastAPI(title="BeastScraper Intelligence API")
+app = FastAPI(title="BeastScraper API")
 
 # Add CORS Middleware
 app.add_middleware(

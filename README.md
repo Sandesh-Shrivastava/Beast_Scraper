@@ -1,4 +1,4 @@
-# BeastScraper: Autonomous Socioeconomic Intelligence Engine
+# BeastScraper
 
 > "Everyone knows scraping until dynamic DOMs, pagination, and auth walls fight back. This is my proof."
 
